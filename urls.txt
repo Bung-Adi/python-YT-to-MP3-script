@@ -1,0 +1,12 @@
+# Add your YouTube links here (one per line)
+# Lines starting with # are comments
+# Format
+# https://www.youtube.com/watch?v=dQw4w9WgXcQ
+# https://youtu.be/VIDEO_ID_HERE
+# You can paste playlist links too:
+# https://www.youtube.com/playlist?list=PLAYLIST_ID
+
+https://youtu.be/hJgtwhXPmho?si=KPwxXOQ-8kTiWgfD
+https://youtu.be/K0XOlF5y8IY?si=yaI9myqXCz9uZ8L5
+https://youtu.be/LEN8g4ASMdc?si=ABszogZRRf_H6RNc
+https://youtu.be/b0M-saxVsvM?si=l_X4_BM6Gv5Yx49E
